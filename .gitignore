@@ -36,3 +36,11 @@ core
 
 .gemini/
 gha-creds-*.json
+
+# Local build artifacts
+/pqlite
+/main
+/cli
+/bench
+/autostake
+/bin/
